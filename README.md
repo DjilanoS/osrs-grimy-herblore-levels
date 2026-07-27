@@ -24,7 +24,7 @@ a herb stops being marked while a boost is up, and comes back when it wears off.
 
 ## Screenshot
 
-![Screenshot](docs/screenshot.png)
+<img width="394" height="120" alt="image" src="https://github.com/user-attachments/assets/1174650f-eb9c-4dc0-a1b8-fac83f34a800" />
 
 ## License
 
